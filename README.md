@@ -2,7 +2,7 @@
 
 Live GPU prices, VRAM requirements and local LLM hardware planning for your AI assistant, from [VRAMGlass](https://vramglass.com/mcp).
 
-Connect it to Grok Bot, Claude, ChatGPT, Claude Code, Codex, Cursor or any MCP client, then ask in plain language. Answers come from the same data as vramglass.com, with links back to the source.
+Connect it to Grok Bot, Claude, ChatGPT, Claude Code, Codex, Cursor or any MCP client, then ask in plain language. Answers come from the same data as vramglass.com, plus posts from X accounts VRAMGlass follows (not shown on the site), with links back to the source.
 
 ```
 https://mcp.vramglass.com/mcp
@@ -88,14 +88,17 @@ The assistant picks the right tool by itself; you don't need to remember these n
 | `get_ebay_deals` | The eBay deals shown on GPU and memory pages: the same rule-filtered listings, up to six |
 | `get_listings` | **Pro.** Every listing behind the latest median price of a GPU or memory kit on one marketplace: title, price, condition, seller and link. Each listing returned counts as one call |
 | `get_rent_prices` | Hourly rental prices on RunPod, Vast.ai and Compshare |
-| `get_strata_results` | Measured Strata engine speeds for Qwen3.8 Flash Next and DeepSeek V4.1 Flash on different GPUs and machines, with the setup and source report |
+| `get_strata_results` | Measured Strata engine speeds for Qwen3.8 Flash Next, Qwen4 35B A3B and DeepSeek V4.1 Flash on different GPUs and machines, with the setup and source report |
 | `get_maya_results` | Measured Project Maya engine speeds for GLM 5.3 Flash on different GPUs and machines, with the setup and source report |
+| `get_news` | Latest GPU, memory & AI news briefs, newest first: summary, tags, original article. Filter: category, company, GPU, date |
+| `get_news_item` | One news brief with its full text |
+| `get_x_posts` | Recent posts from X accounts we follow: full text, summary, tags, engagement. Filter: keyword, account, company, GPU, date |
 
 All tools are read-only. Results include a `page_url` and a `cite` line for attribution.
 
 ## Keys, access and usage
 
-- A key or an authorized app can only read public price and spec data. It can't see your email, price alerts or watchlist, and it can't change anything in your account.
+- A key or an authorized app can only read public data (prices, specs, news briefs, and X posts). It can't see your email, price alerts or watchlist, and it can't change anything in your account.
 - Use one key per tool so you can turn each one off separately. Free accounts can have up to 2 keys and Pro up to 5, each valid for up to one year.
 - Revoke a key or disconnect an app under [MCP connections](https://vramglass.com/account/mcp); it stops working within 30 seconds.
 - Free accounts get 50 calls a day (20 a minute) and Pro 2,000 a day (120 a minute), MCP and the REST API combined, resetting at 00:00 UTC. Pro also unlocks `get_listings`. See [pricing](https://vramglass.com/pricing); for more than 2,000 calls a day, email [hello@vramglass.com](mailto:hello@vramglass.com).
@@ -107,6 +110,7 @@ All tools are read-only. Results include a `page_url` and a `cite` line for attr
 - When you cite the data, credit "VRAMGlass", link back to the relevant page and state the marketplace and date of each price.
 - VRAM and speed figures are planning estimates, not benchmarks. See the [methodology](https://vramglass.com/methodology).
 - Buy and rental links carry VRAMGlass referral parameters. The price you pay stays the same.
+- Summaries, categories, and tags for news briefs and X posts are written by VRAMGlass, while post text and engagement counts reflect their state when captured. When citing a post, link to the original post on X.
 
 ## About this repository
 
