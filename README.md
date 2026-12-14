@@ -88,7 +88,7 @@ The assistant picks the right tool by itself; you don't need to remember these n
 | `get_ebay_deals` | The eBay deals shown on GPU and memory pages: the same rule-filtered listings, up to six |
 | `get_listings` | **Pro.** Every listing behind the latest median price of a GPU or memory kit on one marketplace: title, price, condition, seller and link. Each listing returned counts as one call |
 | `get_rent_prices` | Hourly rental prices on RunPod, Vast.ai and Compshare |
-| `get_strata_results` | Measured Strata engine speeds for Qwen3.8 Flash Next, Qwen4 35B A3B and DeepSeek V4.1 Flash on different GPUs and machines, with the setup and source report |
+| `get_strata_results` | Measured Strata engine speeds for Qwen3.8 Flash Next and Qwen4 35B A3B on different GPUs and machines, with the setup and source report |
 | `get_maya_results` | Measured Project Maya engine speeds for GLM 5.3 Flash on different GPUs and machines, with the setup and source report |
 | `get_news` | Latest GPU, memory & AI news briefs, newest first: summary, tags, original article. Filter: category, company, GPU, date |
 | `get_news_item` | One news brief with its full text |
